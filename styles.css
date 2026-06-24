@@ -1,0 +1,197 @@
+*{
+    padding: 0;
+  margin: 0;
+
+  box-sizing: border-box;
+
+  font-family: poppins;
+}
+
+body{
+    background-color: #fafafa;
+}
+
+.cards{
+   display: flex;
+   flex-direction: column;
+    box-shadow: 10;
+    gap: 30px;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+}
+
+.header{
+    text-align: center;
+    margin-top: 85px;
+    margin-bottom: 76px;
+}
+
+.reliable{
+  font-size: 24px;
+  font-weight: 200;
+  color: #4d4f62;
+}
+
+h2{
+  font-size: 24px;
+  font-weight: 600;
+  color: #4d4f62; 
+}
+
+.subtitle{
+  height: 75px;
+  width: 311px;
+  margin: 16px auto 0;
+  font-size: 15px;
+  opacity: 0.5;
+  color: #4d4f62;
+  justify-content: center;
+  align-items: center;
+}
+
+.Supervisor-card{
+    width: 310px;
+  height: 222px;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px -11px rgba(14, 24, 36, 0.5);
+  background-color: var(--white);
+  border-top: 4px solid #44d3d2;
+}
+
+.supervisor-img{
+  width: 54px;
+  height: 54px;
+  
+}
+
+.Team-Builder-card{
+    width: 310px;
+  height: 222px;
+  padding: 0 0 32px;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.5);
+  background-color: var(--white);  
+   border-top: 4px solid #ea5454;
+}
+
+.teamBuilder-img{
+     width: 54px;
+  height: 54px;
+}
+
+.Karma-card{
+    width: 310px;
+  height: 222px;
+  padding: 0 0 32px;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.5);
+  background-color: var(--white);
+     border-top: 4px solid #fcae4a;
+}
+
+.karma-img{
+     width: 54px;
+  height: 54px;
+}
+
+.Calculator-card{
+    width: 310px;
+  height: 222px;
+  border-radius: 8px;
+  box-shadow: 0 15px 30px -11px rgba(131, 166, 210, 0.5);
+  background-color: var(--white);  
+  border-top: 4px solid #549ef2;
+}
+
+.calculator-img{
+     width: 54px;
+  height: 54px;
+}
+
+h3{
+  margin: 23.4px 89px 1px 28px;
+  font-size: 20px;
+  font-weight: 600;
+  text-align: left;
+  color: #4d4f62;
+}
+
+.cards p{
+  margin: 1px 28px 33px 29px;
+  opacity: 0.5;
+  font-family: Poppins;
+  font-size: 13px;
+  text-align: left;
+  color: #4d4f62;
+}
+
+img{
+margin: 0 31px 32px 226px;
+}
+
+.two-cards{
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+@media (min-width: 1200px) {
+  .cards{
+    flex-direction: row;
+
+  }
+  .header{
+    text-align: center;
+    margin-top: 85px;
+    margin-bottom: 76px;
+  }
+  .reliable{
+    font-size: 36px;
+  font-weight: 200;
+  }
+  h2{
+    font-size: 36px;
+  font-weight: 600;
+  }
+  .subtitle{
+    font-size: 15px;
+    width: 540px;
+    height: 50px;
+  }
+  .Supervisor-card{
+     width: 350px;
+  height: 250px;
+  }
+  .Team-Builder-card{
+    width: 350px;
+  height: 250px;
+  }
+  .Karma-card{
+    width: 350px;
+  height: 250px;
+  }
+  .Calculator-card{
+    width: 350px;
+  height: 250px;
+  }
+  .supervisor-img{
+    width: 64px;
+    height: 64px;
+  }
+  .teamBuilder-img{
+    width: 64px;
+    height: 64px;
+  }
+  .karma-img{
+    width: 64px;
+    height: 64px;
+  }
+  .calculator-img{
+    width: 64px;
+    height: 64px;
+  }
+  img{
+    margin: 32px 32px 32px 254px;
+  }
+  }
